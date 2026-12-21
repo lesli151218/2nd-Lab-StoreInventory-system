@@ -164,7 +164,7 @@ while True:
 
                 total_value += item["price"] * item["qty"]
 
-            print(f"Total value: P(total_value:,.2f)")
+            print(f"Total value: P{total_value:,.2f}")
 
     else:
         print(f"Unknown command: {action}")
